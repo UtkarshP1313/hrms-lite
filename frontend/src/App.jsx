@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 
-const API = "/api";
+const API = "https://hrms-lite-ba3e.onrender.com/api";
 
 function App() {
 
